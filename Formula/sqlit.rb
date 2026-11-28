@@ -1,8 +1,8 @@
 class Sqlit < Formula
   desc "User-friendly TUI for SQL databases"
   homepage "https://github.com/Maxteabag/sqlit"
-  url "https://files.pythonhosted.org/packages/2f/87/06915ba6eb70a175e313f00e4c439fb95bf4123050604a70d1ded7117946/sqlit_tui-1.6.5.tar.gz"
-  sha256 "5c842c47ac9e6e66a6bbd6bf8e279d1b5f7df1c5ab10980ce25c1f3aaa7af0ee"
+  url "https://files.pythonhosted.org/packages/15/de/15941169439b5d66d31581795558dd0bcbca619b3e161df597dc6f8cbcbc/sqlit_tui-1.7.0.tar.gz"
+  sha256 "6d899c02aeded27b7505716c4d5a08ec615996b18d3875b4d515e29ebe726aca"
   license "MIT"
 
   depends_on "python@3.13"
